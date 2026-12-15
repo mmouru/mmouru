@@ -1,4 +1,4 @@
-## SRE / Platform Engineer @ OP Pohjola
+## DevEx @ Verda
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/helm-%230f1689.svg?style=flat-square&logo=helm&logoColor=white)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white)
